@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Force-installs Access Guard (non-removable) in Orbita only.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Chromium\ExtensionInstallForcelist]
+"1"="ogbleliadahnoiammeifollbfeadjama;https://raw.githubusercontent.com/kevinmbaka/guard/main/update.xml"
