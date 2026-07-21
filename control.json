@@ -1,0 +1,5 @@
+{
+  "on": true,
+  "domain": "en.wikipedia.org",
+  "blocked": ["/wiki/Cat"]
+}
